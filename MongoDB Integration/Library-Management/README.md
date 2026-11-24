@@ -4,27 +4,6 @@ A RESTful API built with **Node.js**, **Express**, and **MongoDB (Mongoose)** fo
 
 ---
 
-## Project Structure
-
-```text
-├── config/
-│   └── db.js                 # MongoDB connection setup
-├── controllers/
-│   └── bookController.js     # Route handlers and validation logic
-├── middleware/
-│   ├── errorHandler.js       # Centralized Mongoose & JSON error handling
-│   └── notFound.js           # 404 route handler
-├── models/
-│   └── bookModel.js          # Mongoose Book schema and model
-├── routes/
-│   └── bookRoutes.js         # Express API routes
-├── .env                      # Environment variables (not committed to Git)
-├── package.json
-└── server.js                 # Application entry point
-```
-
----
-
 ## Prerequisites
 
 * **Node.js** (v18 or higher recommended)
@@ -59,13 +38,13 @@ A RESTful API built with **Node.js**, **Express**, and **MongoDB (Mongoose)** fo
 
    **For Local MongoDB:**
    ```env
-   PORT=5000
+   PORT=3000
    MONGO_URI=mongodb://127.0.0.1:27017/bookstore
    ```
 
    **For MongoDB Atlas:**
    ```env
-   PORT=5000
+   PORT=3000
    MONGO_URI=mongodb+srv://<username>:<password>@<cluster-url>/bookstore?retryWrites=true&w=majority
    ```
 
@@ -86,7 +65,7 @@ A RESTful API built with **Node.js**, **Express**, and **MongoDB (Mongoose)** fo
 Once connected, you should see:
 ```text
 MongoDB Connected: 127.0.0.1
-Server running on http://localhost:5000
+Server running on http://localhost:3000
 ```
 
 ---
@@ -99,14 +78,14 @@ Server running on http://localhost:5000
 | `title` | `String` | Yes | Trimmed string |
 | `author` | `String` | Yes | Trimmed string |
 | `category` | `String` | Yes | Trimmed string |
-| `publishedYear` | `Number` | Yes | Integer between `1000` and the current year |
+| `publishedYear` | `Number` | Yes | Integer between `1450` and the current year |
 | `available` | `Boolean` | No | Defaults to `true` |
 
 ---
 
 ## API Endpoints
 
-**Base URL:** `http://localhost:5000/books`
+**Base URL:** `http://localhost:3000/books`
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
