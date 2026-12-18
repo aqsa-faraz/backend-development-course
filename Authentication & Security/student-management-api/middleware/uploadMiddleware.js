@@ -21,6 +21,7 @@ const upload = multer({
 
 // Wrapper to catch Multer errors and return exact HTTP status codes (413 / 400)
 const uploadProfileImage = (req, res, next) => {
+  req.body = req.body || {};
   const singleUpload = upload.single('profileImage');
 
   singleUpload(req, res, (err) => {
